@@ -36,7 +36,7 @@ dependencies {
     implementation("software.amazon.awssdk:ssm:2.57.12")
     implementation("com.github.wnameless.json:json-flattener:0.18.6")
     implementation("com.google.guava:guava:33.6.0-jre")
-    testImplementation("org.mockito:mockito-core:5.24.0")
+    testImplementation("org.mockito:mockito-core:5.25.0")
 }
 
 tasks.test {
